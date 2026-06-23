@@ -1,0 +1,35 @@
+{
+  "name": "analog-desk",
+  "productName": "AnalogDesk",
+  "private": true,
+  "version": "0.1.0",
+  "description": "iOS StandBy-style analog clock + calendar desktop widget",
+  "author": "NextPlatform",
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"vite\" \"env -u ELECTRON_RUN_AS_NODE cross-env NODE_ENV=development electron .\"",
+    "dev:vite": "vite",
+    "dev:electron": "env -u ELECTRON_RUN_AS_NODE cross-env NODE_ENV=development electron .",
+    "build": "vite build",
+    "build:mac": "vite build && env -u ELECTRON_RUN_AS_NODE electron-builder --mac",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.21",
+    "electron-store": "^11.0.2",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "concurrently": "^9.2.3",
+    "cross-env": "^7.0.3",
+    "electron": "^42.4.1",
+    "electron-builder": "^26.15.3",
+    "playwright-core": "^1.61.0",
+    "vite": "^8.1.0"
+  }
+}
